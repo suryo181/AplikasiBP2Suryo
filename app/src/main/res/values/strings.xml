@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<resources>
+    <string name="app_name">AplikasiBP2Suryo</string>
+
+    <string-array name="daftar_kota">
+        <item>Yogyakarta</item>
+        <item>Bandung</item>
+        <item>Solo</item>
+        <item>Jakarta</item>
+        <item>Banten</item>
+    </string-array>
+
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
